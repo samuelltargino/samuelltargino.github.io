@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essent Agro · Samuell Targino</title>
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a href="../index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
+    <ul>
+      <li class="hm"><a href="../index.html#projetos">Projetos</a></li>
+      <li class="hm"><a href="../index.html#casos">Casos</a></li>
+      <li class="hm"><a href="../index.html#sobre">Sobre</a></li>
+      <li><a class="btn sm" href="../index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="phero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="back" href="../index.html#projetos">← Projetos</a>
+    <span class="kind">Plataforma em produção · Grupo Essent</span>
+    <h1>Essent Agro</h1>
+    <p class="lead">Gestão e contabilidade para o agronegócio. Importação automática de NF-e, NFS-e e CT-e, conciliação bancária por OFX e simuladores de IRPF.</p>
+    <dl class="pmeta">
+      <div><dt>Período</dt><dd>fev/2024 a set/2026</dd></div>
+      <div><dt>Papel</dt><dd>Desenvolvedor full stack</dd></div>
+      <div><dt>Stack</dt><dd><div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">BullMQ</span><span class="chip">AWS</span></div></dd></div>
+    </dl>
+    <img class="pcover" src="../capas/0.svg" alt="">
+    
+  </header>
+
+  <section class="explorer rv" aria-label="Telas ilustrativas">
+    <div class="ex-head">
+      <div class="ex-tabs"><button>Painel</button><button>Importação</button><button>IRPF</button></div>
+      <span class="ex-lbl">Telas ilustrativas</span>
+    </div>
+    <div class="ex-frame">
+      <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url"></span></div>
+      <div class="ex-body"><div class="screen" data-url="agro.app/painel"><div class="u-app"><div class="u-side"><span class="on">Painel</span><span class="">Importação</span><span class="">Lançamentos</span><span class="">IRPF</span></div><div class="u-main"><div class="u-title">Painel da empresa</div><div class="u-kpis"><div><span>Produtores</span><b>48</b></div><div><span>Lançamentos</span><b>2.913</b></div><div><span>A conciliar</span><b>12</b></div></div><div class="u-chart"><span>Receitas x despesas</span><div class="u-bars"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:35%"></i><i style="--h:70%"></i><i style="--h:60%"></i><i style="--h:85%"></i><i style="--h:50%"></i><i style="--h:75%"></i><i style="--h:65%"></i><i style="--h:90%"></i><i style="--h:70%"></i><i style="--h:80%"></i></div></div></div></div></div><div class="screen" data-url="agro.app/importacao"><div class="u-app"><div class="u-side"><span class="">Painel</span><span class="on">Importação</span><span class="">Lançamentos</span><span class="">IRPF</span></div><div class="u-main"><div class="u-title">Importação de documentos</div><div class="u-table" style="--cols:4"><div class="u-row u-h"><span>Documento</span><span>Origem</span><span>Tipo</span><span>Status</span></div><div class="u-row"><span>nfe_8812.xml</span><span>webhook</span><span>NF-e</span><span><i class="u-pill ok">importado</i></span></div><div class="u-row"><span>cte_0331.xml</span><span>upload</span><span>CT-e</span><span><i class="u-pill ok">importado</i></span></div><div class="u-row"><span>nfse_1207.xml</span><span>chave</span><span>NFS-e</span><span><i class="u-pill wait">processando</i></span></div><div class="u-row"><span>extrato_nov.ofx</span><span>upload</span><span>OFX</span><span><i class="u-pill info">conciliar</i></span></div></div></div></div></div><div class="screen" data-url="agro.app/irpf"><div class="u-app"><div class="u-side"><span class="">Painel</span><span class="">Importação</span><span class="">Lançamentos</span><span class="on">IRPF</span></div><div class="u-main"><div class="u-title">Simulador de IRPF</div><div class="u-form"><label>Produtor<span>Produtor 12</span></label><label>Receita da atividade<span>R$ 412.300,00</span></label><label>Despesas<span>R$ 268.950,00</span></label></div><div class="u-result"><span>Resultado tributável estimado</span><b>R$ 143.350,00</b></div></div></div></div></div>
+    </div>
+  </section>
+
+  <div class="pdest"><div class="rv"><b>160 mil+</b><span>documentos fiscais importados</span></div><div class="rv"><b>180 mil+</b><span>lançamentos financeiros</span></div><div class="rv"><b>26</b><span>empresas em produção</span></div></div>
+
+  <section class="pbody">
+    <div class="rv"><span class="num">Contexto</span><p class="big2">Uma plataforma usada por 26 empresas e cerca de 630 produtores rurais, com documentos fiscais chegando o tempo todo e cálculos financeiros que não podem errar um centavo.</p></div>
+    <div class="rv"><span class="num">O que fiz</span><ul class="ticks"><li>Importação de XML de NF-e, NFS-e e CT-e por webhook, upload e consulta por chave de acesso</li><li>Extratos OFX para conciliação bancária</li><li>Processamento de alto volume com Redis e BullMQ</li><li>Lançamentos, parcerias entre produtores, Funrural/INSS e simuladores de IRPF</li><li>Migração de usuários e dados de uma plataforma legada, com validação de integridade</li><li>Deploy na AWS, com CloudWatch e Sentry</li></ul></div>
+  </section>
+
+  <a class="pnext rv" href="css-pje.html"><span class="num">Próximo projeto</span><b>CSS · protocolo no PJe <span class="ar">→</span></b></a>
+
+  <footer>
+    <span>© 2026 Samuell Targino</span>
+    <span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span>
+  </footer>
+</main>
+<script>
+(() => {
+  const prog = document.getElementById('prog');
+  addEventListener('scroll', () => { const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`; }, {passive:true});
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) * 70) + 'ms'; el.classList.add('in'); io.unobserve(el); }), {threshold:.1});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  // explorador de telas
+  document.querySelectorAll('.explorer').forEach(ex => {
+    const tabs = [...ex.querySelectorAll('.ex-tabs button')], screens = [...ex.querySelectorAll('.screen')];
+    let i = 0, timer;
+    const show = n => { i = n; tabs.forEach((t, k) => t.classList.toggle('on', k === n)); screens.forEach((s, k) => s.classList.toggle('on', k === n)); ex.querySelector('.ex-url').textContent = screens[n].dataset.url; };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { clearInterval(timer); show(k); }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show((i + 1) % screens.length), 5000);
+    show(0);
+  });
+})();
+</script>
+</body>
+</html>

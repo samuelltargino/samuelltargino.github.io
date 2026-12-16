@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobrar só quando o protocolo dá certo · Samuell Targino</title>
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a href="../index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
+    <ul>
+      <li class="hm"><a href="../index.html#projetos">Projetos</a></li>
+      <li class="hm"><a href="../index.html#casos">Casos</a></li>
+      <li class="hm"><a href="../index.html#sobre">Sobre</a></li>
+      <li><a class="btn sm" href="../index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="phero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="back" href="../index.html#casos">← Casos</a>
+    <span class="kind">Caso 02 · CSS · protocolo no PJe · Jurídico · cobrança</span>
+    <h1>Cobrar só quando o protocolo dá certo</h1>
+    <p class="lead">Uma fila consumida por robô em que o cliente só paga crédito quando a petição é de fato protocolada.</p>
+  </header>
+
+  <section class="cflow rv" aria-label="Fluxo"><span class="rv">Petição enviada</span><i class="arr">→</i><span class="rv">Fila</span><i class="arr">→</i><span class="rv">Robô protocola</span><i class="arr">→</i><span class="rv">Confirmado?</span><i class="arr">→</i><span class="rv">Debita crédito</span></section>
+
+  <section class="pbody">
+    <div class="rv"><span class="num">Problema</span><p class="big2">O protocolo no PJe pode falhar por motivos fora do controle do cliente. Cobrar no envio faria o cliente pagar por erro do sistema.</p></div>
+    <div class="rv"><span class="num">Solução</span><p class="big2">Cada petição vira um item de fila. O robô pega o item com claim atômico, avisa que está vivo com heartbeat, reenvia o que falha e só debita o crédito na confirmação.</p></div>
+  </section>
+  <section class="pbody">
+    <div class="rv"><span class="num">Decisões técnicas</span><ul class="ticks"><li>Claim atômico: dois robôs nunca pegam o mesmo item</li><li>Heartbeat para detectar robô travado e liberar o item</li><li>Reenvio de itens com erro</li><li>Crédito cobrado apenas no sucesso</li></ul></div>
+    <div class="rv"><span class="num">Resultado</span><div class="pdest small"><div class="rv"><b>Do zero</b><span>produto construído</span></div><div class="rv"><b>Só no sucesso</b><span>cobrança de créditos</span></div><div class="rv"><b>2FA</b><span>credenciais criptografadas</span></div></div></div>
+  </section>
+  <div class="cta"><a class="btn" href="../projetos/css-pje.html">Ver o projeto CSS · protocolo no PJe <span class="ar">→</span></a></div>
+
+  <a class="pnext rv" href="isolar-dados-por-escritorio.html"><span class="num">Próximo caso</span><b>Isolar os dados de cada escritório <span class="ar">→</span></b></a>
+
+  <footer>
+    <span>© 2026 Samuell Targino</span>
+    <span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span>
+  </footer>
+</main>
+<script>
+(() => {
+  const prog = document.getElementById('prog');
+  addEventListener('scroll', () => { const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`; }, {passive:true});
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) * 70) + 'ms'; el.classList.add('in'); io.unobserve(el); }), {threshold:.1});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  // explorador de telas
+  document.querySelectorAll('.explorer').forEach(ex => {
+    const tabs = [...ex.querySelectorAll('.ex-tabs button')], screens = [...ex.querySelectorAll('.screen')];
+    let i = 0, timer;
+    const show = n => { i = n; tabs.forEach((t, k) => t.classList.toggle('on', k === n)); screens.forEach((s, k) => s.classList.toggle('on', k === n)); ex.querySelector('.ex-url').textContent = screens[n].dataset.url; };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { clearInterval(timer); show(k); }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show((i + 1) % screens.length), 5000);
+    show(0);
+  });
+})();
+</script>
+</body>
+</html>

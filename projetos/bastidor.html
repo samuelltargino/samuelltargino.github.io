@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bastidor · Samuell Targino</title>
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a href="../index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
+    <ul>
+      <li class="hm"><a href="../index.html#projetos">Projetos</a></li>
+      <li class="hm"><a href="../index.html#casos">Casos</a></li>
+      <li class="hm"><a href="../index.html#sobre">Sobre</a></li>
+      <li><a class="btn sm" href="../index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="phero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="back" href="../index.html#projetos">← Projetos</a>
+    <span class="kind">Estúdio próprio</span>
+    <h1>Bastidor</h1>
+    <p class="lead">Estúdio de presença digital. Fiz a concepção, o design e o desenvolvimento do site.</p>
+    <dl class="pmeta">
+      <div><dt>Período</dt><dd>Projeto pessoal</dd></div>
+      <div><dt>Papel</dt><dd>Concepção, design e front-end</dd></div>
+      <div><dt>Stack</dt><dd><div class="chips"><span class="chip">Design</span><span class="chip">Front-end</span></div></dd></div>
+    </dl>
+    <img class="pcover" src="../capas/5.svg" alt="">
+    <div class="cta"><a class="btn" href="https://bastidorstudio.com.br" target="_blank" rel="noopener">Ver site <span class="ar">↗</span></a></div>
+  </header>
+
+  <section class="explorer rv" aria-label="Telas ilustrativas">
+    <div class="ex-head">
+      <div class="ex-tabs"><button>Site</button></div>
+      <span class="ex-lbl">Telas ilustrativas</span>
+    </div>
+    <div class="ex-frame">
+      <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url"></span></div>
+      <div class="ex-body"><div class="screen" data-url="bastidorstudio.com.br"><div class="u-solo u-site"><b>Presença digital para negócios</b><p>Tela ilustrativa da página inicial</p><em class="u-btn">Ver projetos</em><div class="u-grid3"><i></i><i></i><i></i></div></div></div></div>
+    </div>
+  </section>
+
+  <div class="pdest"><div class="rv"><b>Site</b><span>bastidorstudio.com.br</span></div><div class="rv"><b>Design</b><span>e front-end</span></div><div class="rv"><b>Do zero</b><span>marca e site</span></div></div>
+
+  <section class="pbody">
+    <div class="rv"><span class="num">Contexto</span><p class="big2">Um estúdio para criar a presença digital de pequenos negócios. O próprio site é a vitrine do trabalho.</p></div>
+    <div class="rv"><span class="num">O que fiz</span><ul class="ticks"><li>Concepção da marca e do posicionamento</li><li>Design e desenvolvimento do site</li></ul></div>
+  </section>
+
+  <a class="pnext rv" href="danfio.html"><span class="num">Próximo projeto</span><b>Danfio <span class="ar">→</span></b></a>
+
+  <footer>
+    <span>© 2026 Samuell Targino</span>
+    <span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span>
+  </footer>
+</main>
+<script>
+(() => {
+  const prog = document.getElementById('prog');
+  addEventListener('scroll', () => { const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`; }, {passive:true});
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) * 70) + 'ms'; el.classList.add('in'); io.unobserve(el); }), {threshold:.1});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  // explorador de telas
+  document.querySelectorAll('.explorer').forEach(ex => {
+    const tabs = [...ex.querySelectorAll('.ex-tabs button')], screens = [...ex.querySelectorAll('.screen')];
+    let i = 0, timer;
+    const show = n => { i = n; tabs.forEach((t, k) => t.classList.toggle('on', k === n)); screens.forEach((s, k) => s.classList.toggle('on', k === n)); ex.querySelector('.ex-url').textContent = screens[n].dataset.url; };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { clearInterval(timer); show(k); }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show((i + 1) % screens.length), 5000);
+    show(0);
+  });
+})();
+</script>
+</body>
+</html>

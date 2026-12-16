@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prospect · Samuell Targino</title>
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a href="../index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
+    <ul>
+      <li class="hm"><a href="../index.html#projetos">Projetos</a></li>
+      <li class="hm"><a href="../index.html#casos">Casos</a></li>
+      <li class="hm"><a href="../index.html#sobre">Sobre</a></li>
+      <li><a class="btn sm" href="../index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="phero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="back" href="../index.html#projetos">← Projetos</a>
+    <span class="kind">Projeto próprio · IA</span>
+    <h1>Prospect</h1>
+    <p class="lead">Coleta e qualifica contatos e escreve mensagens personalizadas com a API da Claude.</p>
+    <dl class="pmeta">
+      <div><dt>Período</dt><dd>Projeto pessoal</dd></div>
+      <div><dt>Papel</dt><dd>Produto e código</dd></div>
+      <div><dt>Stack</dt><dd><div class="chips"><span class="chip">Fastify</span><span class="chip">tRPC</span><span class="chip">Next.js</span><span class="chip">BullMQ</span></div></dd></div>
+    </dl>
+    <img class="pcover" src="../capas/4.svg" alt="">
+    
+  </header>
+
+  <section class="explorer rv" aria-label="Telas ilustrativas">
+    <div class="ex-head">
+      <div class="ex-tabs"><button>Contatos</button><button>Mensagem</button></div>
+      <span class="ex-lbl">Telas ilustrativas</span>
+    </div>
+    <div class="ex-frame">
+      <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url"></span></div>
+      <div class="ex-body"><div class="screen" data-url="prospect.app/contatos"><div class="u-table" style="--cols:4"><div class="u-row u-h"><span>Contato</span><span>Segmento</span><span>Nota</span><span>Etapa</span></div><div class="u-row"><span>Empresa 01</span><span>Serviços</span><span>8,5</span><span><i class="u-pill ok">qualificado</i></span></div><div class="u-row"><span>Empresa 02</span><span>Comércio</span><span>6,0</span><span><i class="u-pill info">revisar</i></span></div><div class="u-row"><span>Empresa 03</span><span>Saúde</span><span>—</span><span><i class="u-pill wait">coletando</i></span></div><div class="u-row"><span>Empresa 04</span><span>Serviços</span><span>9,1</span><span><i class="u-pill ok">qualificado</i></span></div></div></div><div class="screen" data-url="prospect.app/mensagem"><div class="u-solo"><div class="u-msg"><span>Rascunho para Empresa 04</span><p>Olá! Vi que vocês… <i>(texto gerado a partir dos dados do contato)</i></p></div><div class="u-row2"><em class="u-btn">Aprovar</em><em class="u-btn ghost">Gerar outra</em></div></div></div></div>
+    </div>
+  </section>
+
+  <div class="pdest"><div class="rv"><b>Filas</b><span>coleta e qualificação</span></div><div class="rv"><b>IA</b><span>mensagens personalizadas</span></div><div class="rv"><b>tRPC</b><span>API tipada</span></div></div>
+
+  <section class="pbody">
+    <div class="rv"><span class="num">Contexto</span><p class="big2">Prospectar à mão é lento: achar contatos, ver se fazem sentido e escrever uma mensagem para cada um. O Prospect faz as três etapas em fila.</p></div>
+    <div class="rv"><span class="num">O que fiz</span><ul class="ticks"><li>Coleta e qualificação de contatos em filas BullMQ</li><li>Mensagens personalizadas geradas com a API da Claude</li><li>API com Fastify e tRPC e painel em Next.js</li></ul></div>
+  </section>
+
+  <a class="pnext rv" href="bastidor.html"><span class="num">Próximo projeto</span><b>Bastidor <span class="ar">→</span></b></a>
+
+  <footer>
+    <span>© 2026 Samuell Targino</span>
+    <span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span>
+  </footer>
+</main>
+<script>
+(() => {
+  const prog = document.getElementById('prog');
+  addEventListener('scroll', () => { const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`; }, {passive:true});
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) * 70) + 'ms'; el.classList.add('in'); io.unobserve(el); }), {threshold:.1});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  // explorador de telas
+  document.querySelectorAll('.explorer').forEach(ex => {
+    const tabs = [...ex.querySelectorAll('.ex-tabs button')], screens = [...ex.querySelectorAll('.screen')];
+    let i = 0, timer;
+    const show = n => { i = n; tabs.forEach((t, k) => t.classList.toggle('on', k === n)); screens.forEach((s, k) => s.classList.toggle('on', k === n)); ex.querySelector('.ex-url').textContent = screens[n].dataset.url; };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { clearInterval(timer); show(k); }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show((i + 1) % screens.length), 5000);
+    show(0);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Importar milhares de notas sem travar · Samuell Targino</title>
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a href="../index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
+    <ul>
+      <li class="hm"><a href="../index.html#projetos">Projetos</a></li>
+      <li class="hm"><a href="../index.html#casos">Casos</a></li>
+      <li class="hm"><a href="../index.html#sobre">Sobre</a></li>
+      <li><a class="btn sm" href="../index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="phero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="back" href="../index.html#casos">← Casos</a>
+    <span class="kind">Caso 01 · Essent Agro · Fiscal · filas</span>
+    <h1>Importar milhares de notas sem travar</h1>
+    <p class="lead">Documentos fiscais chegando por webhook, upload e consulta por chave, em volume alto, sem segurar a tela do usuário.</p>
+  </header>
+
+  <section class="cflow rv" aria-label="Fluxo"><span class="rv">Webhook, upload ou chave</span><i class="arr">→</i><span class="rv">Fila</span><i class="arr">→</i><span class="rv">Leitura do XML</span><i class="arr">→</i><span class="rv">Lançamento</span><i class="arr">→</i><span class="rv">Status na tela</span></section>
+
+  <section class="pbody">
+    <div class="rv"><span class="num">Problema</span><p class="big2">Os documentos chegam por três caminhos e em volume alto. Processar tudo na hora, dentro da requisição, deixaria o usuário esperando e qualquer falha derrubaria o lote.</p></div>
+    <div class="rv"><span class="num">Solução</span><p class="big2">Cada documento entra numa fila (Redis e BullMQ) e é processado em segundo plano. A tela acompanha o status e uma falha fica isolada naquele documento.</p></div>
+  </section>
+  <section class="pbody">
+    <div class="rv"><span class="num">Decisões técnicas</span><ul class="ticks"><li>Filas com Redis e BullMQ para o processamento de alto volume</li><li>Três entradas (webhook, upload e consulta por chave) indo para o mesmo processamento</li><li>Cálculos monetários precisos nos lançamentos gerados</li></ul></div>
+    <div class="rv"><span class="num">Resultado</span><div class="pdest small"><div class="rv"><b>160 mil+</b><span>documentos fiscais importados</span></div><div class="rv"><b>26</b><span>empresas usando</span></div><div class="rv"><b>~630</b><span>produtores rurais</span></div></div></div>
+  </section>
+  <div class="cta"><a class="btn" href="../projetos/essent-agro.html">Ver o projeto Essent Agro <span class="ar">→</span></a></div>
+
+  <a class="pnext rv" href="cobrar-so-no-sucesso.html"><span class="num">Próximo caso</span><b>Cobrar só quando o protocolo dá certo <span class="ar">→</span></b></a>
+
+  <footer>
+    <span>© 2026 Samuell Targino</span>
+    <span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span>
+  </footer>
+</main>
+<script>
+(() => {
+  const prog = document.getElementById('prog');
+  addEventListener('scroll', () => { const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`; }, {passive:true});
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) * 70) + 'ms'; el.classList.add('in'); io.unobserve(el); }), {threshold:.1});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  // explorador de telas
+  document.querySelectorAll('.explorer').forEach(ex => {
+    const tabs = [...ex.querySelectorAll('.ex-tabs button')], screens = [...ex.querySelectorAll('.screen')];
+    let i = 0, timer;
+    const show = n => { i = n; tabs.forEach((t, k) => t.classList.toggle('on', k === n)); screens.forEach((s, k) => s.classList.toggle('on', k === n)); ex.querySelector('.ex-url').textContent = screens[n].dataset.url; };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { clearInterval(timer); show(k); }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show((i + 1) % screens.length), 5000);
+    show(0);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuell Targino · Desenvolvedor Full Stack</title>
+<meta name="description" content="Desenvolvedor Full Stack. SaaS multiempresa, documentos fiscais, filas e integrações, com React, Next.js, Node.js e PostgreSQL.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
+    <ul>
+      <li class="hm"><a href="index.html#projetos">Projetos</a></li>
+      <li class="hm"><a href="index.html#casos">Casos</a></li>
+      <li class="hm"><a href="index.html#sobre">Sobre</a></li>
+      <li><a class="btn sm" href="index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div>
+      <h1>Eu construo SaaS que aguenta produção:<br>
+        <span class="rot" aria-live="polite"><span class="on">notas fiscais.</span><span>filas de alto volume.</span><span>sistemas multiempresa.</span><span>integrações com IA.</span></span>
+      </h1>
+      <p class="lead">Sou Samuell Targino, desenvolvedor full stack. Desde 2024 crio e evoluo sistemas em produção com React, Next.js, Node.js e PostgreSQL, do XML da nota ao deploy.</p>
+      <div class="cta">
+        <a class="btn pri" href="#projetos">Ver projetos <span class="ar">→</span></a>
+        <a class="btn" href="#casos">Ler os casos</a>
+      </div>
+    </div>
+    <div class="console deploy" id="dp" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i><span>entrega · exportar planilha</span><b class="ns" id="dpNow"></b></div>
+      <div class="stp"><div class="pg"></div><div class="s"><i>1</i>ideia</div><div class="s"><i>2</i>pesquisa</div><div class="s"><i>3</i>ux/ui</div><div class="s"><i>4</i>dados</div><div class="s"><i>5</i>código</div><div class="s"><i>6</i>testes</div><div class="s"><i>7</i>deploy</div></div>
+      <div class="stage">
+        <div class="art"><div class="note">“Quero a planilha do mês do cliente sem copiar nota por nota.”<small>— pedido do escritório</small></div></div>
+        <div class="art"><div class="res" id="dpRes">
+          <div class="rh"><span>pesquisa · conversa com o escritório</span><span>3 achados</span></div>
+          <div class="it"><b>hoje</b>copia nota por nota para a planilha</div>
+          <div class="it"><b>risco</b>nota de um cliente no arquivo de outro</div>
+          <div class="it"><b>precisa</b>separar por cliente e por mês</div>
+        </div></div>
+        <div class="art"><div class="wf">
+          <div class="wh"><span>wireframe · exportar planilha</span><span>v1</span></div>
+          <div class="wb"><div class="fld"><small>Cliente</small><span>Cliente 04 <em>▾</em></span></div><div class="fld"><small>Mês</small><span>Novembro <em>▾</em></span></div><div class="go">Gerar planilha</div>
+          <svg class="cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z"/></svg></div>
+          <div class="ann">um clique, sem copiar nota por nota</div>
+        </div></div>
+        <div class="art"><div class="er"><div><b>escritorio</b><span>id</span><span>nome</span></div><i>→</i><div><b>cliente</b><span>escritorio_id</span><span>cnpj</span></div><i>→</i><div><b>nota</b><span>cliente_id</span><span>emitida_em</span><span>valor</span></div></div></div>
+        <div class="art"><div class="code" id="dpCode"></div></div>
+        <div class="art"><div class="tests" id="dpTests">
+          <div><span><span class="ok">✓</span> exporta as notas do período</span><span>38ms</span></div>
+          <div><span><span class="ok">✓</span> ignora notas de outro cliente</span><span>21ms</span></div>
+          <div><span><span class="ok">✓</span> nunca mostra outro escritório</span><span>17ms</span></div>
+          <div><span><span class="ok">✓</span> e2e: botão gera o arquivo</span><span>1.2s</span></div>
+          <div class="sum"><span>4 de 4 passaram</span><span class="ok">ok</span></div>
+        </div></div>
+        <div class="art"><div class="live"><div class="mini"><span>Cliente 04 · novembro · 176 notas</span><em>Gerar planilha</em></div><div class="toast">✓ cliente-04-nov.xlsx pronto</div><div class="lg"><span class="ok">✓</span> build <span class="ok">✓</span> migração <span class="ok">✓</span> deploy<br>no ar · em uso pelo escritório</div></div></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="marq" aria-hidden="true"><div class="track">
+    <span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>Redis</span><span>BullMQ</span><span>AWS</span><span>Docker</span><span>Playwright</span><span>Tailwind</span><span>Sentry</span>
+    <span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>Redis</span><span>BullMQ</span><span>AWS</span><span>Docker</span><span>Playwright</span><span>Tailwind</span><span>Sentry</span>
+  </div></div>
+
+  <div class="stats" aria-label="Números de projetos em produção">
+    <div class="stat rv"><svg class="spark" viewBox="0 0 70 28"><path d="M0 24 L12 20 L22 22 L34 12 L46 14 L58 6 L70 2"/></svg><b data-to="160" data-suf=" mil+">0</b><span>documentos fiscais importados</span></div>
+    <div class="stat rv"><svg class="spark" viewBox="0 0 70 28"><path d="M0 22 L10 24 L22 16 L32 18 L44 10 L56 8 L70 3"/></svg><b data-to="180" data-suf=" mil+">0</b><span>lançamentos financeiros em produção</span></div>
+    <div class="stat rv"><svg class="spark" viewBox="0 0 70 28"><path d="M0 25 L14 22 L24 18 L36 19 L48 11 L60 9 L70 5"/></svg><b data-to="26">0</b><span>empresas usando o Essent Agro</span></div>
+    <div class="stat rv"><svg class="spark" viewBox="0 0 70 28"><path d="M0 23 L12 21 L24 19 L36 14 L46 15 L58 7 L70 4"/></svg><b data-to="630" data-pre="~">0</b><span>produtores rurais atendidos</span></div>
+  </div>
+
+  <section id="projetos">
+    <div class="sh rv">
+      <div><span class="num">01</span><h2>Projetos</h2></div>
+      <p>Produtos próprios e trabalhos em produção. Clique em um projeto para explorar as telas.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card feat rv">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <span class="status">Em desenvolvimento · produto próprio</span>
+          <h3><a class="stretch" href="projetos/danfio.html">Danfio</a></h3>
+          <p>Gerenciador de notas fiscais para escritórios de contabilidade. Lê o XML das notas, organiza por cliente e exporta para planilha, com cada escritório isolado no próprio espaço.</p>
+          <ul>
+            <li>Leitura de XML de NF-e e exportação em XLSX</li>
+            <li>Multiempresa: cada escritório com seus dados separados</li>
+            <li>Processamento em filas e testes de ponta a ponta</li>
+          </ul>
+          <div class="chips"><span class="chip">NestJS</span><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Playwright</span></div>
+        </div>
+        <div class="fx" aria-hidden="true"><img class="cv" src="capas/1.svg" alt=""><div class="mock">
+          <div class="bar"><i></i><i></i><i></i><em id="cnt">0 notas lidas</em></div>
+          <div class="q">fila <span class="bars"><i id="qbar"></i></span> <span id="qn">0</span></div>
+          <div class="row h"><span>Nota</span><span>Emitente</span><span>Status</span></div>
+          <div class="rows" id="rows"></div>
+        </div></div>
+      </article>
+
+      <article class="card half rv">
+        <img class="cv" src="capas/0.svg" alt="" loading="lazy">
+        <span class="kind">Plataforma em produção</span>
+        <h3><a class="stretch" href="projetos/essent-agro.html">Essent Agro</a></h3>
+        <p>Gestão e contabilidade para o agronegócio. Importação automática de NF-e, NFS-e e CT-e e conciliação bancária por OFX.</p>
+        <ul>
+          <li>Mais de 160 mil documentos fiscais importados</li>
+          <li>Alto volume em filas com Redis e BullMQ</li>
+          <li>Simuladores de IRPF e relatórios em XLSX</li>
+        </ul>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">BullMQ</span><span class="chip">AWS</span></div>
+      </article>
+
+      <article class="card half rv">
+        <img class="cv" src="capas/2.svg" alt="" loading="lazy">
+        <span class="kind">Produto construído do zero</span>
+        <h3><a class="stretch" href="projetos/css-pje.html">CSS · protocolo no PJe</a></h3>
+        <p>Automatiza o protocolo de petições no PJe. Fui responsável por quase todo o código.</p>
+        <ul>
+          <li>Fila consumida por robô, com reenvio de itens com erro</li>
+          <li>Créditos cobrados só quando o protocolo dá certo</li>
+          <li>Credenciais criptografadas, 2FA, auditoria e LGPD</li>
+        </ul>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">PostgreSQL</span><span class="chip">Playwright</span></div>
+      </article>
+
+      <article class="card third rv">
+        <img class="cv" src="capas/3.svg" alt="" loading="lazy">
+        <span class="kind">Projeto próprio · IA</span>
+        <h3><a class="stretch" href="projetos/verifica.html">Verifica</a></h3>
+        <p>Confere afirmações em fontes oficiais e mostra o veredito com as fontes. Aplicação web e extensão para Chrome.</p>
+        <div class="chips"><span class="chip">TypeScript</span><span class="chip">Next.js</span></div>
+      </article>
+
+      <article class="card third rv">
+        <img class="cv" src="capas/4.svg" alt="" loading="lazy">
+        <span class="kind">Projeto próprio · IA</span>
+        <h3><a class="stretch" href="projetos/prospect.html">Prospect</a></h3>
+        <p>Coleta e qualifica contatos e escreve mensagens personalizadas com a API da Claude.</p>
+        <div class="chips"><span class="chip">Fastify</span><span class="chip">tRPC</span><span class="chip">BullMQ</span></div>
+      </article>
+
+      <article class="card third rv">
+        <img class="cv" src="capas/5.svg" alt="" loading="lazy">
+        <span class="kind">Estúdio próprio</span>
+        <h3><a class="stretch" href="projetos/bastidor.html">Bastidor</a></h3>
+        <p>Estúdio de presença digital: concepção, design e desenvolvimento do site.</p>
+        <div class="chips"><span class="chip">Design</span><span class="chip">Front-end</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="casos">
+    <div class="sh rv">
+      <div><span class="num">02</span><h2>Casos</h2></div>
+      <p>Problemas reais e como resolvi cada um. Clique para ver o fluxo e as decisões.</p>
+    </div>
+    <div class="clist">
+      <a class="crow rv" href="casos/importar-notas-sem-travar.html"><span class="cn">01</span><div><h3>Importar milhares de notas sem travar</h3><p>Documentos fiscais chegando por webhook, upload e consulta por chave, em volume alto, sem segurar a tela do usuário.</p></div><span class="cp">Essent Agro</span><span class="ca">→</span></a>
+      <a class="crow rv" href="casos/cobrar-so-no-sucesso.html"><span class="cn">02</span><div><h3>Cobrar só quando o protocolo dá certo</h3><p>Uma fila consumida por robô em que o cliente só paga crédito quando a petição é de fato protocolada.</p></div><span class="cp">CSS · protocolo no PJe</span><span class="ca">→</span></a>
+      <a class="crow rv" href="casos/isolar-dados-por-escritorio.html"><span class="cn">03</span><div><h3>Isolar os dados de cada escritório</h3><p>Vários escritórios no mesmo sistema, com o próprio banco barrando acesso indevido.</p></div><span class="cp">ACF</span><span class="ca">→</span></a>
+    </div>
+  </section>
+
+  <section id="como">
+    <div class="sh rv">
+      <div><span class="num">03</span><h2>Como trabalho</h2></div>
+      <p>O mesmo caminho em todo projeto, do primeiro papo ao sistema rodando.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv"><span>01</span><h4>Entender o problema</h4><p>Antes do código, quem usa, o que dói e o que é sucesso.</p></li>
+      <li class="rv"><span>02</span><h4>Modelar os dados</h4><p>Tabelas, permissões e regras certas evitam retrabalho depois.</p></li>
+      <li class="rv"><span>03</span><h4>Entregar em partes</h4><p>Versões pequenas no ar, com testes, para ajustar cedo.</p></li>
+      <li class="rv"><span>04</span><h4>Acompanhar em produção</h4><p>Logs, alertas e correções olhando o uso real.</p></li>
+    </ol>
+  </section>
+
+  <section id="experiencia">
+    <div class="sh rv"><div><span class="num">04</span><h2>Experiência</h2></div></div>
+    <div class="xp" id="xp">
+      <div class="fill" id="xpfill"></div>
+      <div class="job rv">
+        <div class="when">fev/2024 – nov/2026<br>Remoto · PJ</div>
+        <div>
+          <h3>Desenvolvedor Full Stack</h3>
+          <span class="co">Grupo Essent</span>
+          <p>Quatro produtos SaaS multiempresa, nas áreas fiscal, contábil, jurídica e editorial.</p>
+          <ul>
+            <li><b>Essent Agro:</b> importação de notas fiscais, filas de alto volume, cálculos financeiros precisos e deploy na AWS</li>
+            <li><b>CSS e ECOS:</b> protocolo automatizado no PJe e geração de conteúdo e imagens com IA em lote</li>
+            <li><b>ACF:</b> relatórios contábeis por IA, cobrança por créditos e permissões por escritório no banco</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job rv">
+        <div class="when">dez/2025 – mar/2026</div>
+        <div>
+          <h3>Desenvolvedor Full Stack</h3>
+          <span class="co">Linkme Tur</span>
+          <p>Marketplace B2B do turismo gaúcho, feito em equipe: painel por papel, propostas e contratação, mensagens em tempo real e nova landing page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="sh rv"><div><span class="num">05</span><h2>Stack</h2></div></div>
+    <div class="stack">
+      <div class="rv"><h4>Front-end</h4><div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">shadcn/Radix</span><span class="chip">TanStack Query</span><span class="chip">Zod</span></div></div>
+      <div class="rv"><h4>Back-end e dados</h4><div class="chips"><span class="chip">Node.js</span><span class="chip">NestJS</span><span class="chip">Fastify</span><span class="chip">PostgreSQL</span><span class="chip">Prisma</span><span class="chip">Redis</span><span class="chip">BullMQ</span></div></div>
+      <div class="rv"><h4>Infra e qualidade</h4><div class="chips"><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Sentry</span><span class="chip">Playwright</span></div></div>
+      <div class="rv"><h4>IA</h4><div class="chips"><span class="chip">APIs de IA generativa</span><span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">Cursor</span></div></div>
+    </div>
+  </section>
+
+
+  <section id="sobre">
+    <div class="sh rv"><div><span class="num">06</span><h2>Sobre</h2></div></div>
+    <div class="about">
+      <div class="pic rv"><img src="foto.jpg" alt="Foto de Samuell Targino"></div>
+      <div>
+        <p class="big rv">Gosto de pegar um processo <em>chato e manual</em> e transformar em sistema que roda sozinho, com dados no lugar certo.</p>
+        <p class="txt rv">Trabalho com produtos SaaS desde 2024, nas áreas fiscal, contábil, jurídica e de turismo. Fora do trabalho, construo produtos próprios como o Danfio e o Verifica, e escrevo sobre o que aprendo no caminho.</p>
+        <div class="facts">
+          <div class="rv"><h4>Formação</h4><ul><li>Programador BR</li><li>Rocketseat</li><li>G4</li><li>Cursos de UX</li></ul></div>
+          <div class="rv"><h4>Idiomas</h4><ul><li>Português nativo</li><li>Inglês: escuta avançada</li><li>Espanhol básico</li></ul></div>
+          <div class="rv"><h4>Ferramentas de IA</h4><ul><li>Claude Code</li><li>Codex</li><li>Cursor</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact has-mos rv" id="contato">
+    <div class="ctxt">
+      <h2>Vamos conversar?</h2>
+      <p>Respondo rápido por e-mail ou LinkedIn.</p>
+      <div class="cta">
+      <a class="btn pri" href="mailto:samuelltargino.dev@gmail.com">Enviar e-mail <span class="ar">→</span></a>
+      <a class="btn" href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn <span class="ar">↗</span></a>
+      <a class="btn" href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub <span class="ar">↗</span></a>
+      </div>
+    </div>
+    <div class="cmos" aria-hidden="true"><div class="wall"></div></div>
+  </div>
+
+  <footer>
+    <span>© 2026 Samuell Targino</span>
+    <span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // scroll progress + timeline fill
+  const prog = document.getElementById('prog'), xp = document.getElementById('xp'), fill = document.getElementById('xpfill');
+  const onScroll = () => {
+    const h = document.documentElement;
+    prog.style.transform = `scaleX(${h.scrollTop / (h.scrollHeight - h.clientHeight)})`;
+    const r = xp.getBoundingClientRect(), vh = innerHeight;
+    const p = Math.min(1, Math.max(0, (vh * .7 - r.top) / r.height));
+    fill.style.height = (p * (r.height - 16)) + 'px';
+  };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // reveal + counters
+  const fmt = n => n.toLocaleString('pt-BR');
+  const count = el => {
+    const to = +el.dataset.to, pre = el.dataset.pre || '', suf = el.dataset.suf || '';
+    if (reduce) { el.textContent = pre + fmt(to) + suf; return; }
+    const t0 = performance.now(), d = 1600;
+    const step = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = pre + fmt(Math.round(to * e)) + suf; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, sib = [...el.parentElement.children].filter(c => c.classList.contains('rv'));
+    el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) * 80) + 'ms';
+    el.classList.add('in');
+    el.querySelectorAll('[data-to]').forEach(count);
+    io.unobserve(el);
+  }), {threshold:.15});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // rotating words
+  const words = [...document.querySelectorAll('h1 .rot span')]; let wi = 0;
+  if (!reduce) setInterval(() => {
+    const cur = words[wi]; cur.classList.remove('on'); cur.classList.add('out');
+    wi = (wi + 1) % words.length; const nx = words[wi];
+    nx.classList.remove('out'); void nx.offsetWidth; nx.classList.add('on');
+    setTimeout(() => cur.classList.remove('out'), 650);
+  }, 2400);
+
+  // live Danfio mock (fictitious data)
+  const rows = document.getElementById('rows'), cnt = document.getElementById('cnt'), qbar = document.getElementById('qbar'), qn = document.getElementById('qn');
+  const clientes = ['Cliente A','Cliente B','Cliente C','Cliente D'];
+  let n = 123, lidas = 0, fila = 7;
+  const addRow = () => {
+    const r = document.createElement('div'); r.className = 'row';
+    const c = clientes[Math.floor(Math.random()*clientes.length)];
+    r.innerHTML = `<span>NF-e 000.${n++}</span><span>${c}</span><span class="wait">na fila</span>`;
+    rows.prepend(r);
+    setTimeout(() => { const s = r.lastElementChild; s.className = 'ok'; s.textContent = '● lida'; lidas++; cnt.textContent = fmt(lidas) + ' notas lidas'; }, 900 + Math.random()*700);
+    while (rows.children.length > 5) rows.lastElementChild.remove();
+    fila = Math.max(1, Math.min(12, fila + (Math.random() < .5 ? -1 : 1)));
+    qbar.style.width = (fila / 12 * 100) + '%'; qn.textContent = fila;
+  };
+  for (let i = 0; i < 4; i++) addRow();
+  if (!reduce) setInterval(addRow, 1700);
+
+
+  // card do hero: da ideia ao deploy
+  const dp = document.getElementById('dp');
+  const arts = [...dp.querySelectorAll('.art')], ss = [...dp.querySelectorAll('.stp .s')], pg = dp.querySelector('.pg'), now = document.getElementById('dpNow');
+  const last = ss.length - 1, CODE = 4, TESTS = 5;
+  const codeSrc = `<span class="k">async</span> <span class="f">exportar</span>(escritorioId, clienteId, mes) {
+  <span class="k">const</span> notas = <span class="k">await</span> db.nota.<span class="f">findMany</span>({
+    where: { escritorioId, clienteId, mes },
+  });
+  <span class="k">return</span> fila.<span class="f">add</span>(<span class="s">'gerar-xlsx'</span>, { notas });
+}`;
+  const codeEl = document.getElementById('dpCode');
+  const tests = [...document.querySelectorAll('#dpTests div')], finds = [...document.querySelectorAll('#dpRes .it')];
+  let typing;
+  const typeCode = () => { let n = 0; clearTimeout(typing);
+    const tick = () => { n += 3; let out = '', vis = 0, tag = false;
+      for (const ch of codeSrc) { if (ch === '<') tag = true; if (tag) { out += ch; if (ch === '>') tag = false; continue; } if (vis++ >= n) break; out += ch; }
+      codeEl.innerHTML = out + '<span class="caret"></span>'; if (vis >= n) typing = setTimeout(tick, 30); };
+    tick(); };
+  const stagger = (list, wait) => { list.forEach(t => t.classList.remove('in')); list.forEach((t, k) => setTimeout(() => t.classList.add('in'), reduce ? 0 : wait * k + 200)); };
+  const show = i => {
+    ss.forEach((s, k) => { s.classList.toggle('on', k <= i); s.classList.toggle('now', k === i); });
+    pg.style.width = `calc(${i / last} * (100% - 2 * var(--c)))`;
+    arts.forEach((a, k) => a.classList.toggle('on', k === i));
+    now.textContent = `${i + 1}/${ss.length} · ${ss[i].lastChild.textContent}`;
+    if (i === 1) stagger(finds, 350);
+    if (i === CODE) { if (reduce) codeEl.innerHTML = codeSrc; else typeCode(); }
+    if (i === TESTS) stagger(tests, 250);
+  };
+  let st = 0;
+  const next = () => { st = (st + 1) % ss.length; show(st); setTimeout(next, st === CODE ? 4400 : 2900); };
+  if (reduce) show(last); else { show(0); setTimeout(next, 2900); }
+})();
+</script>
+<script>
+(() => {
+  const wall = document.querySelector('.cmos .wall'); if (!wall) return;
+  const t = [
+    '<b>Essent Agro</b><div class="k"><i></i><i></i><i></i></div><div class="bb"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i></div>',
+    '<b>CSS · fila</b><div class="r"></div><div class="r a"></div><div class="r"></div><div class="r s"></div><div class="r a"></div>',
+    '<b>Danfio</b><div class="k"><i></i><i></i></div><div class="r"></div><div class="r s"></div><div class="r"></div>',
+    '<b>Verifica</b><div class="r"></div><div class="r s"></div><div class="r a"></div>',
+    '<b>Prospect</b><div class="r"></div><div class="r a"></div><div class="r s"></div><div class="r"></div>',
+    '<b>IRPF</b><div class="k"><i></i></div><div class="r"></div><div class="r a"></div>'];
+  for (let c = 0; c < 3; c++) { const col = document.createElement('div'); col.className = 'col'; let h = '';
+    for (let i = 0; i < 12; i++) h += `<div class="sc">${t[(i + c * 2) % t.length]}</div>`; col.innerHTML = h; wall.append(col); }
+})();
+</script>
+</body>
+</html>
