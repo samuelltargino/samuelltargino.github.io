@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prospect · Samuell Targino</title>
+<title>Auditor · Samuell Targino</title>
 <link rel="icon" href="../logo.svg">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -26,33 +26,32 @@
     <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
     <a class="back" href="../index.html#projetos">← Projetos</a>
     <span class="kind">Projeto próprio · IA</span>
-    <h1>Prospect</h1>
-    <p class="lead">Coleta e qualifica contatos e escreve mensagens personalizadas com a API da Claude.</p>
+    <h1>Auditor</h1>
+    <p class="lead">Analisa o site de um negócio local e explica, em linguagem de dono, o que está custando clientes.</p>
     <dl class="pmeta">
-      <div><dt>Período</dt><dd>Projeto pessoal</dd></div>
-      <div><dt>Papel</dt><dd>Produto e código</dd></div>
-      <div><dt>Stack</dt><dd><div class="chips"><span class="chip">Fastify</span><span class="chip">tRPC</span><span class="chip">Next.js</span><span class="chip">BullMQ</span></div></dd></div>
+      <div><dt>Período</dt><dd>2026 · projeto pessoal</dd></div>
+      <div><dt>Papel</dt><dd>Produto, design e código</dd></div>
+      <div><dt>Stack</dt><dd><div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">API da Claude</span></div></dd></div>
     </dl>
-    <img class="pcover" src="../capas/4.svg" alt="">
     
   </header>
 
-  <section class="explorer rv" aria-label="Telas ilustrativas">
+  <section class="explorer rv" aria-label="Telas do projeto">
     <div class="ex-head">
-      <div class="ex-tabs"><button>Contatos</button><button>Mensagem</button></div>
-      <span class="ex-lbl">Telas ilustrativas</span>
+      <div class="ex-tabs"><button>Relatório</button><button>Achados</button><button>Funil</button><button>Histórico</button><button>Proposta</button></div>
+      <span class="ex-lbl">Telas do sistema · dados de exemplo</span>
     </div>
     <div class="ex-frame">
       <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url"></span></div>
-      <div class="ex-body"><div class="screen" data-url="prospect.app/contatos"><div class="u-table" style="--cols:4"><div class="u-row u-h"><span>Contato</span><span>Segmento</span><span>Nota</span><span>Etapa</span></div><div class="u-row"><span>Empresa 01</span><span>Serviços</span><span>8,5</span><span><i class="u-pill ok">qualificado</i></span></div><div class="u-row"><span>Empresa 02</span><span>Comércio</span><span>6,0</span><span><i class="u-pill info">revisar</i></span></div><div class="u-row"><span>Empresa 03</span><span>Saúde</span><span>—</span><span><i class="u-pill wait">coletando</i></span></div><div class="u-row"><span>Empresa 04</span><span>Serviços</span><span>9,1</span><span><i class="u-pill ok">qualificado</i></span></div></div></div><div class="screen" data-url="prospect.app/mensagem"><div class="u-solo"><div class="u-msg"><span>Rascunho para Empresa 04</span><p>Olá! Vi que vocês… <i>(texto gerado a partir dos dados do contato)</i></p></div><div class="u-row2"><em class="u-btn">Aprovar</em><em class="u-btn ghost">Gerar outra</em></div></div></div></div>
+      <div class="ex-body shots"><div class="screen" data-url="auditor.app/relatorio"><img src="../telas/auditor-1.jpg" alt="Relatório com a nota do site analisado" width="1600" height="860"></div><div class="screen" data-url="auditor.app/relatorio#achados"><img src="../telas/auditor-2.jpg" alt="Achados separados por categoria" width="1600" height="860"></div><div class="screen" data-url="auditor.app/pipeline"><img src="../telas/auditor-3.jpg" alt="Funil de contatos por etapa" width="1600" height="860"></div><div class="screen" data-url="auditor.app/historico"><img src="../telas/auditor-4.jpg" alt="Histórico de sites analisados" width="1600" height="860"></div><div class="screen" data-url="auditor.app/propostas"><img src="../telas/auditor-5.jpg" alt="Montagem da proposta comercial para o cliente" width="1600" height="860"></div></div>
     </div>
   </section>
 
-  <div class="pdest"><div class="rv"><b>Filas</b><span>coleta e qualificação</span></div><div class="rv"><b>IA</b><span>mensagens personalizadas</span></div><div class="rv"><b>tRPC</b><span>API tipada</span></div></div>
+  <div class="pdest"><div class="rv"><b>6</b><span>áreas avaliadas no site</span></div><div class="rv"><b>Nota</b><span>e prioridades do que corrigir</span></div><div class="rv"><b>Link</b><span>de relatório para enviar</span></div></div>
 
   <section class="pbody">
-    <div class="rv"><span class="num">Contexto</span><p class="big2">Prospectar à mão é lento: achar contatos, ver se fazem sentido e escrever uma mensagem para cada um. O Prospect faz as três etapas em fila.</p></div>
-    <div class="rv"><span class="num">O que fiz</span><ul class="ticks"><li>Coleta e qualificação de contatos em filas BullMQ</li><li>Mensagens personalizadas geradas com a API da Claude</li><li>API com Fastify e tRPC e painel em Next.js</li></ul></div>
+    <div class="rv"><span class="num">Contexto</span><p class="big2">Dono de pequeno negócio não entende um relatório técnico de site. O Auditor faz o diagnóstico e traduz cada achado em perda ou risco para o negócio.</p></div>
+    <div class="rv"><span class="num">O que fiz</span><ul class="ticks"><li>Diagnóstico de desempenho, segurança, SEO, conversão, design e acessibilidade</li><li>Explicação dos achados em linguagem simples com a API da Claude</li><li>Relatório com nota, prioridades e link para compartilhar</li><li>Telas de contatos, funil e propostas</li></ul></div>
   </section>
 
   <a class="pnext rv" href="bastidor.html"><span class="num">Próximo projeto</span><b>Bastidor <span class="ar">→</span></b></a>

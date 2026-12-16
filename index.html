@@ -29,41 +29,43 @@
     <div class="grid-bg" aria-hidden="true"></div>
     <div>
       <h1>Eu construo SaaS que aguenta produção:<br>
-        <span class="rot" aria-live="polite"><span class="on">notas fiscais.</span><span>filas de alto volume.</span><span>sistemas multiempresa.</span><span>integrações com IA.</span></span>
+        <span class="rot" aria-live="polite"><span class="on">da ideia ao deploy.</span><span>filas de alto volume.</span><span>sistemas multiempresa.</span><span>integrações com IA.</span></span>
       </h1>
-      <p class="lead">Sou Samuell Targino, desenvolvedor full stack. Desde 2024 crio e evoluo sistemas em produção com React, Next.js, Node.js e PostgreSQL, do XML da nota ao deploy.</p>
+      <p class="lead">Sou Samuell Targino, desenvolvedor full stack. Desde 2024 crio e evoluo sistemas em produção com React, Next.js, Node.js e PostgreSQL, da interface ao deploy.</p>
       <div class="cta">
         <a class="btn pri" href="#projetos">Ver projetos <span class="ar">→</span></a>
         <a class="btn" href="#casos">Ler os casos</a>
       </div>
     </div>
     <div class="console deploy" id="dp" aria-hidden="true">
-      <div class="bar"><i></i><i></i><i></i><span>entrega · exportar planilha</span><b class="ns" id="dpNow"></b></div>
+      <div class="bar"><i></i><i></i><i></i><span>entrega · convidar a equipe</span><b class="ns" id="dpNow"></b></div>
       <div class="stp"><div class="pg"></div><div class="s"><i>1</i>ideia</div><div class="s"><i>2</i>pesquisa</div><div class="s"><i>3</i>ux/ui</div><div class="s"><i>4</i>dados</div><div class="s"><i>5</i>código</div><div class="s"><i>6</i>testes</div><div class="s"><i>7</i>deploy</div></div>
       <div class="stage">
-        <div class="art"><div class="note">“Quero a planilha do mês do cliente sem copiar nota por nota.”<small>— pedido do escritório</small></div></div>
+        <div class="art"><div class="note">“E se a equipe toda usasse o mesmo sistema, cada pessoa com o seu acesso?”<small>— ideia de produto</small></div></div>
         <div class="art"><div class="res" id="dpRes">
-          <div class="rh"><span>pesquisa · conversa com o escritório</span><span>3 achados</span></div>
-          <div class="it"><b>hoje</b>copia nota por nota para a planilha</div>
-          <div class="it"><b>risco</b>nota de um cliente no arquivo de outro</div>
-          <div class="it"><b>precisa</b>separar por cliente e por mês</div>
+          <div class="rh"><span>pesquisa · o que ouvir antes de construir</span><span>3 grupos</span></div>
+          <div class="mural">
+            <div class="col"><b>Quem usa</b><div class="pi y">quem cria a conta</div><div class="pi y">quem é convidado</div></div>
+            <div class="col"><b>Onde trava</b><div class="pi o">senha dividida</div><div class="pi o">ninguém sabe quem fez</div></div>
+            <div class="col"><b>Precisa</b><div class="pi a">convite por e-mail</div><div class="pi a">papéis de acesso</div></div>
+          </div>
         </div></div>
         <div class="art"><div class="wf">
-          <div class="wh"><span>wireframe · exportar planilha</span><span>v1</span></div>
-          <div class="wb"><div class="fld"><small>Cliente</small><span>Cliente 04 <em>▾</em></span></div><div class="fld"><small>Mês</small><span>Novembro <em>▾</em></span></div><div class="go">Gerar planilha</div>
+          <div class="wh"><span>wireframe · convidar pessoa</span><span>v1</span></div>
+          <div class="wb"><div class="fld"><small>E-mail</small><span>ana@time.test</span></div><div class="fld"><small>Papel</small><span>Editor <em>▾</em></span></div><div class="go">Enviar convite</div>
           <svg class="cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19z"/></svg></div>
-          <div class="ann">um clique, sem copiar nota por nota</div>
+          <div class="ann">um campo e um papel</div>
         </div></div>
-        <div class="art"><div class="er"><div><b>escritorio</b><span>id</span><span>nome</span></div><i>→</i><div><b>cliente</b><span>escritorio_id</span><span>cnpj</span></div><i>→</i><div><b>nota</b><span>cliente_id</span><span>emitida_em</span><span>valor</span></div></div></div>
+        <div class="art"><div class="er"><div><b>time</b><span>id</span><span>nome</span></div><i>→</i><div><b>convite</b><span>time_id</span><span>email</span><span>expira_em</span></div><i>→</i><div><b>membro</b><span>time_id</span><span>papel</span></div></div></div>
         <div class="art"><div class="code" id="dpCode"></div></div>
         <div class="art"><div class="tests" id="dpTests">
-          <div><span><span class="ok">✓</span> exporta as notas do período</span><span>38ms</span></div>
-          <div><span><span class="ok">✓</span> ignora notas de outro cliente</span><span>21ms</span></div>
-          <div><span><span class="ok">✓</span> nunca mostra outro escritório</span><span>17ms</span></div>
-          <div><span><span class="ok">✓</span> e2e: botão gera o arquivo</span><span>1.2s</span></div>
+          <div><span><span class="ok">✓</span> envia o convite</span><span>38ms</span></div>
+          <div><span><span class="ok">✓</span> recusa convite vencido</span><span>21ms</span></div>
+          <div><span><span class="ok">✓</span> só admin pode convidar</span><span>17ms</span></div>
+          <div><span><span class="ok">✓</span> e2e: a pessoa entra</span><span>1.2s</span></div>
           <div class="sum"><span>4 de 4 passaram</span><span class="ok">ok</span></div>
         </div></div>
-        <div class="art"><div class="live"><div class="mini"><span>Cliente 04 · novembro · 176 notas</span><em>Gerar planilha</em></div><div class="toast">✓ cliente-04-nov.xlsx pronto</div><div class="lg"><span class="ok">✓</span> build <span class="ok">✓</span> migração <span class="ok">✓</span> deploy<br>no ar · em uso pelo escritório</div></div></div>
+        <div class="art"><div class="live"><div class="mini"><span>Equipe · 4 pessoas</span><em>Enviar convite</em></div><div class="toast">✓ convite enviado</div><div class="lg"><span class="ok">✓</span> build <span class="ok">✓</span> migração <span class="ok">✓</span> deploy<br>no ar · pronto para usar</div></div></div>
       </div>
     </div>
   </header>
@@ -135,25 +137,25 @@
 
       <article class="card third rv">
         <img class="cv" src="capas/3.svg" alt="" loading="lazy">
-        <span class="kind">Projeto próprio · IA</span>
-        <h3><a class="stretch" href="projetos/verifica.html">Verifica</a></h3>
-        <p>Confere afirmações em fontes oficiais e mostra o veredito com as fontes. Aplicação web e extensão para Chrome.</p>
-        <div class="chips"><span class="chip">TypeScript</span><span class="chip">Next.js</span></div>
+        <span class="kind">Projeto próprio</span>
+        <h3><a class="stretch" href="projetos/rastro.html">Rastro</a></h3>
+        <p>Acompanha candidaturas de emprego: etapa, próximo passo e compatibilidade com a vaga.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">PostgreSQL</span></div>
       </article>
 
       <article class="card third rv">
         <img class="cv" src="capas/4.svg" alt="" loading="lazy">
         <span class="kind">Projeto próprio · IA</span>
-        <h3><a class="stretch" href="projetos/prospect.html">Prospect</a></h3>
-        <p>Coleta e qualifica contatos e escreve mensagens personalizadas com a API da Claude.</p>
-        <div class="chips"><span class="chip">Fastify</span><span class="chip">tRPC</span><span class="chip">BullMQ</span></div>
+        <h3><a class="stretch" href="projetos/auditor.html">Auditor</a></h3>
+        <p>Analisa o site de um negócio local e explica, em linguagem simples, o que está custando clientes.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">Claude API</span></div>
       </article>
 
       <article class="card third rv">
         <img class="cv" src="capas/5.svg" alt="" loading="lazy">
         <span class="kind">Estúdio próprio</span>
         <h3><a class="stretch" href="projetos/bastidor.html">Bastidor</a></h3>
-        <p>Estúdio de presença digital: concepção, design e desenvolvimento do site.</p>
+        <p>Software sob medida para pequenos negócios: concepção, design e desenvolvimento do site.</p>
         <div class="chips"><span class="chip">Design</span><span class="chip">Front-end</span></div>
       </article>
     </div>
@@ -209,6 +211,14 @@
           <p>Marketplace B2B do turismo gaúcho, feito em equipe: painel por papel, propostas e contratação, mensagens em tempo real e nova landing page.</p>
         </div>
       </div>
+      <div class="job rv">
+        <div class="when">out/2023<br>Freelance</div>
+        <div>
+          <h3>UX/UI Designer</h3>
+          <span class="co">Start Educação</span>
+          <p>Trabalho de design, sem código, para uma empresa de formação de professores: UX/UI no Figma e site no Wix. <a href="https://www.starteducacao.com/" target="_blank" rel="noopener">Ver site ↗</a></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -229,7 +239,7 @@
       <div class="pic rv"><img src="foto.jpg" alt="Foto de Samuell Targino"></div>
       <div>
         <p class="big rv">Gosto de pegar um processo <em>chato e manual</em> e transformar em sistema que roda sozinho, com dados no lugar certo.</p>
-        <p class="txt rv">Trabalho com produtos SaaS desde 2024, nas áreas fiscal, contábil, jurídica e de turismo. Fora do trabalho, construo produtos próprios como o Danfio e o Verifica, e escrevo sobre o que aprendo no caminho.</p>
+        <p class="txt rv">Trabalho com produtos SaaS desde 2024, nas áreas fiscal, contábil, jurídica e de turismo. Fora do trabalho, construo produtos próprios como o Danfio e o Auditor, e escrevo sobre o que aprendo no caminho.</p>
         <div class="facts">
           <div class="rv"><h4>Formação</h4><ul><li>Programador BR</li><li>Rocketseat</li><li>G4</li><li>Cursos de UX</li></ul></div>
           <div class="rv"><h4>Idiomas</h4><ul><li>Português nativo</li><li>Inglês: escuta avançada</li><li>Espanhol básico</li></ul></div>
@@ -324,14 +334,15 @@
   const dp = document.getElementById('dp');
   const arts = [...dp.querySelectorAll('.art')], ss = [...dp.querySelectorAll('.stp .s')], pg = dp.querySelector('.pg'), now = document.getElementById('dpNow');
   const last = ss.length - 1, CODE = 4, TESTS = 5;
-  const codeSrc = `<span class="k">async</span> <span class="f">exportar</span>(escritorioId, clienteId, mes) {
-  <span class="k">const</span> notas = <span class="k">await</span> db.nota.<span class="f">findMany</span>({
-    where: { escritorioId, clienteId, mes },
+  const codeSrc = `<span class="k">async</span> <span class="f">convidar</span>(time, email, papel) {
+  <span class="k">await</span> <span class="f">exigirAdmin</span>(time);
+  <span class="k">const</span> convite = <span class="k">await</span> <span class="f">criarConvite</span>({
+    time, email, papel,
   });
-  <span class="k">return</span> fila.<span class="f">add</span>(<span class="s">'gerar-xlsx'</span>, { notas });
+  <span class="k">return</span> fila.<span class="f">add</span>(<span class="s">'email'</span>, convite);
 }`;
   const codeEl = document.getElementById('dpCode');
-  const tests = [...document.querySelectorAll('#dpTests div')], finds = [...document.querySelectorAll('#dpRes .it')];
+  const tests = [...document.querySelectorAll('#dpTests div')], finds = [...document.querySelectorAll('#dpRes .pi')];
   let typing;
   const typeCode = () => { let n = 0; clearTimeout(typing);
     const tick = () => { n += 3; let out = '', vis = 0, tag = false;
@@ -344,7 +355,7 @@
     pg.style.width = `calc(${i / last} * (100% - 2 * var(--c)))`;
     arts.forEach((a, k) => a.classList.toggle('on', k === i));
     now.textContent = `${i + 1}/${ss.length} · ${ss[i].lastChild.textContent}`;
-    if (i === 1) stagger(finds, 350);
+    if (i === 1) stagger(finds, 250);
     if (i === CODE) { if (reduce) codeEl.innerHTML = codeSrc; else typeCode(); }
     if (i === TESTS) stagger(tests, 250);
   };
@@ -360,8 +371,8 @@
     '<b>Essent Agro</b><div class="k"><i></i><i></i><i></i></div><div class="bb"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i></div>',
     '<b>CSS · fila</b><div class="r"></div><div class="r a"></div><div class="r"></div><div class="r s"></div><div class="r a"></div>',
     '<b>Danfio</b><div class="k"><i></i><i></i></div><div class="r"></div><div class="r s"></div><div class="r"></div>',
-    '<b>Verifica</b><div class="r"></div><div class="r s"></div><div class="r a"></div>',
-    '<b>Prospect</b><div class="r"></div><div class="r a"></div><div class="r s"></div><div class="r"></div>',
+    '<b>Rastro</b><div class="r"></div><div class="r s"></div><div class="r a"></div>',
+    '<b>Auditor</b><div class="r"></div><div class="r a"></div><div class="r s"></div><div class="r"></div>',
     '<b>IRPF</b><div class="k"><i></i></div><div class="r"></div><div class="r a"></div>'];
   for (let c = 0; c < 3; c++) { const col = document.createElement('div'); col.className = 'col'; let h = '';
     for (let i = 0; i < 12; i++) h += `<div class="sc">${t[(i + c * 2) % t.length]}</div>`; col.innerHTML = h; wall.append(col); }

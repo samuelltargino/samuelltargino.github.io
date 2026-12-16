@@ -236,8 +236,7 @@
 
   /* logo símbolo + texto */
   .logo{display:inline-flex;align-items:center;gap:10px;color:var(--tx)}
-  .logo svg{width:26px;height:26px;color:var(--acc);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-  .logo:hover svg{transform:rotate(-90deg)}
+  .logo svg{width:26px;height:26px;color:var(--acc)}
   .logo .lt{font-size:16px;letter-spacing:-.01em}
 
   /* casos */
@@ -458,7 +457,7 @@
   .deploy .art.on .toast{animation:rowin .5s .5s both cubic-bezier(.2,.8,.2,1)}
   .deploy .live .toast{align-self:flex-end;padding:10px 14px;border-radius:10px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line));background:color-mix(in srgb,var(--acc) 10%,var(--card));font-size:12px;color:var(--acc)}
   .deploy .live .lg{font-size:12px;line-height:1.8;color:var(--mut)}
-  @media (max-width:640px){.deploy{height:auto;min-height:380px}.deploy .er{flex-wrap:wrap}.deploy .er i{display:none}.deploy .er div{min-width:0}.deploy .code{font-size:10.5px}}
+  @media (max-width:640px){.deploy{height:auto;min-height:380px}.deploy .er{flex-wrap:wrap}.deploy .er i{display:none}.deploy .er div{min-width:0}.deploy .code{font-size:10px}.deploy .tests{font-size:12px}}
 
 /* V9: capas dos projetos */
 .card .cv{display:block;width:calc(100% + 56px);max-width:none;margin:-28px -28px 6px;aspect-ratio:16/7;object-fit:cover;object-position:72% 50%;border-bottom:1px solid var(--line);transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .4s;filter:saturate(.92)}
@@ -483,10 +482,12 @@
 .deploy .stp::before,.deploy .stp .pg{top:36px}
 .deploy .res{display:flex;flex-direction:column;gap:10px;font-size:12.5px}
 .deploy .res .rh{display:flex;justify-content:space-between;color:var(--mut);font-size:11px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-.deploy .res .it{display:flex;gap:12px;align-items:baseline;padding:11px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc2);color:var(--tx);font:14px/1.4 Inter,system-ui,sans-serif;opacity:0;transform:translateX(-8px);transition:all .35s}
-.deploy .res .it:nth-of-type(3){border-left-color:#ffb86b}.deploy .res .it:nth-of-type(4){border-left-color:var(--acc)}
-.deploy .res .it.in{opacity:1;transform:none}
-.deploy .res .it b{font:500 11px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.06em;min-width:58px}
+.deploy .mural{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.deploy .mural .col{display:flex;flex-direction:column;gap:10px}
+.deploy .mural .col>b{font:600 10px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.08em;text-align:center;white-space:nowrap}
+.deploy .mural .pi{min-height:50px;display:flex;align-items:center;padding:8px 10px;border-radius:4px;color:#14161a;font:600 12.5px/1.3 Inter,system-ui,sans-serif;box-shadow:0 8px 16px -6px #000;--g:-2deg;opacity:0;transform:scale(1.15) rotate(var(--g));transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.deploy .mural .pi.in{opacity:1;transform:rotate(var(--g))}
+.deploy .mural .y{background:var(--acc)}.deploy .mural .o{background:#ffb86b;--g:1.6deg}.deploy .mural .a{background:var(--acc2);--g:-1deg}
 .deploy .wf{position:relative;height:100%;display:flex;flex-direction:column;border:1px dashed color-mix(in srgb,var(--acc3) 55%,var(--line));border-radius:10px;overflow:hidden}
 .deploy .wf .wh{display:flex;justify-content:space-between;padding:8px 12px;font-size:11px;color:var(--acc3);border-bottom:1px dashed color-mix(in srgb,var(--acc3) 40%,var(--line))}
 .deploy .wf .wb{position:relative;flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px;align-content:start}
@@ -508,7 +509,15 @@
   .deploy .stp .s i{width:28px;height:28px;font-size:11px}
   .deploy .stp::before,.deploy .stp .pg{top:30px}
   .deploy .bar span{display:none}
-  .deploy .res .it{font-size:13px;padding:9px 12px}
+  .deploy .mural{gap:6px}.deploy .mural .pi{font-size:11px;padding:7px 6px;min-height:52px}.deploy .mural .col>b{font-size:9px;letter-spacing:.02em}
   @keyframes wfcur{to{left:96px;top:96px}}
 }
 @media (prefers-reduced-motion:reduce){.deploy .art.on .wf .cur,.deploy .art.on .wf .go{animation:none}.card .cv{transition:none}}
+
+/* telas reais nas páginas de projeto */
+.ex-body.shots,.explorer .ex-body.shots{min-height:0;aspect-ratio:1600/860}
+.ex-body.shots .screen img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+
+/* celular: nada passa da largura da tela */
+html{overflow-x:clip}
+@media (max-width:640px){.stack{grid-template-columns:minmax(0,1fr)}}
