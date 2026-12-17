@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 580" role="img" aria-label="Arte geométrica inspirada em rotas de turismo">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102e2a"/>
+      <stop offset=".56" stop-color="#087b63"/>
+      <stop offset="1" stop-color="#133a4b"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#d4f36a"/>
+      <stop offset="1" stop-color="#26d6a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="580" fill="url(#sea)"/>
+  <path d="M0 480C220 420 294 190 535 206s284 266 524 208 303-221 441-224v390H0Z" fill="#071b1d" opacity=".36"/>
+  <path d="M-40 438C194 438 217 161 475 161s281 273 520 273 288-174 545-174" fill="none" stroke="url(#route)" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 22" opacity=".9"/>
+  <g fill="#d4f36a" stroke="#123b39" stroke-width="12">
+    <circle cx="174" cy="411" r="30"/>
+    <circle cx="477" cy="161" r="30"/>
+    <circle cx="995" cy="434" r="30"/>
+    <circle cx="1432" cy="260" r="30"/>
+  </g>
+  <circle cx="1135" cy="170" r="215" fill="#1bc58d" opacity=".13"/>
+  <circle cx="1135" cy="170" r="152" fill="none" stroke="#cbf3d9" stroke-width="2" opacity=".24"/>
+  <path d="M1135 58c-56 0-102 45-102 101 0 72 102 172 102 172s102-100 102-172c0-56-46-101-102-101Zm0 139a38 38 0 1 1 0-76 38 38 0 0 1 0 76Z" fill="#d4f36a" opacity=".92"/>
+</svg>

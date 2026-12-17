@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essent ACF · Samuell Targino</title>
+<meta name="description" content="Essent ACF, SaaS multi-escritório para análises contábeis e fiscais assistidas por IA, com validação do contador responsável.">
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../tailwind.css?v=tw-3">
+<link rel="stylesheet" href="../style.css?v=tw-4">
+</head>
+<body class="min-h-screen bg-canvas text-ink font-sans text-base leading-[1.6] antialiased overflow-x-hidden">
+<div class="prog" id="prog"></div>
+<nav class="sticky top-0 z-20 border-b border-stroke bg-canvas/75 backdrop-blur-[14px]"><div class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5 flex h-16 items-center justify-between">
+  <a href="../index.html" class="logo" aria-label="samuell.dev, início"><span class="lt">samuell<span>.</span>dev</span></a>
+  <ul class="flex list-none items-center gap-[30px] text-sm"><li class="hm max-[900px]:hidden"><a href="../index.html#projetos">Projetos</a></li><li class="hm max-[900px]:hidden"><a href="../index.html#casos">Casos</a></li><li><a class="btn sm" href="../index.html#contato">Contato</a></li></ul>
+</div></nav>
+<main class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5">
+  <header class="phero relative max-w-[860px] pt-16 pb-10">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+
+    <span class="kind">SaaS · análise contábil e fiscal</span>
+    <h1>Essent ACF</h1>
+    <p class="lead">Plataforma multi-escritório que organiza análises contábeis e fiscais assistidas por IA, com revisão e homologação do contador responsável.</p>
+    <dl class="pmeta">
+      <div><dt>Produto</dt><dd>Analisador contábil e fiscal</dd></div>
+      <div><dt>Fluxos</dt><dd>Onboarding, mensal e preventivo</dd></div>
+      <div><dt>Tecnologias</dt><dd><div class="chips"><span class="chip">React</span><span class="chip">TanStack Start</span><span class="chip">Bun</span><span class="chip">Express</span><span class="chip">Prisma</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">pgvector</span></div></dd></div>
+    </dl>
+  </header>
+  <section class="explorer project-art rv" aria-label="Tela real do projeto Essent ACF">
+    <div class="ex-head"><span class="ex-lbl">Tela real do Essent ACF · acesso</span></div>
+    <div class="ex-frame">
+      <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url">Essent ACF · acesso</span></div>
+      <div class="ex-body shots"><div class="screen on"><img src="../telas/acf-login.png" alt="Tela de acesso real do Essent ACF, capturada na aplicação local" width="1470" height="838"></div></div>
+    </div>
+  </section>
+  <section class="pbody">
+    <div class="rv"><span class="num">O produto</span><p class="big2">O Essent ACF apoia escritórios contábeis na avaliação de documentos e indicadores, transformando análises recorrentes em relatórios que passam pela validação profissional antes de chegar ao cliente.</p></div>
+    <div class="rv"><span class="num">Pontos principais</span><ul class="ticks"><li>Jornada para análises de onboarding, mensais e preventivas</li><li>Indicadores apurados por regras determinísticas e relatórios redigidos com apoio de IA</li><li>Estrutura multi-escritório com permissões e separação de dados</li><li>Pipeline para leitura de documentos e geração de relatórios</li></ul></div>
+  </section>
+  <a class="pnext rv" href="danfio.html"><span class="num">Próximo projeto</span><b>Danfio <span class="ar">→</span></b></a>
+  <footer><span>© 2026 Samuell Targino</span><span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span></footer>
+</main>
+<script>(()=>{const p=document.getElementById('prog');addEventListener('scroll',()=>{const h=document.documentElement;p.style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`},{passive:true});const show=()=>document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));if(!('IntersectionObserver'in window)){show();return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))})();</script>
+</body></html>

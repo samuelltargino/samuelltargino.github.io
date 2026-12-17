@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkMeTur · Samuell Targino</title>
+<meta name="description" content="LinkMeTur é um marketplace B2B que conecta empresas contratantes e prestadores de serviços no turismo.">
+<link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../tailwind.css?v=tw-3">
+<link rel="stylesheet" href="../style.css?v=tw-4">
+</head>
+<body class="min-h-screen bg-canvas text-ink font-sans text-base leading-[1.6] antialiased overflow-x-hidden">
+<div class="prog" id="prog"></div>
+<nav class="sticky top-0 z-20 border-b border-stroke bg-canvas/75 backdrop-blur-[14px]"><div class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5 flex h-16 items-center justify-between">
+  <a href="../index.html" class="logo" aria-label="samuell.dev, início"><span class="lt">samuell<span>.</span>dev</span></a>
+  <ul class="flex list-none items-center gap-[30px] text-sm"><li class="hm max-[900px]:hidden"><a href="../index.html#projetos">Projetos</a></li><li class="hm max-[900px]:hidden"><a href="../index.html#casos">Casos</a></li><li><a class="btn sm" href="../index.html#contato">Contato</a></li></ul>
+</div></nav>
+<main class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5">
+  <header class="phero relative max-w-[860px] pt-16 pb-10">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <span class="kind">Marketplace B2B · turismo</span>
+    <h1>LinkMeTur</h1>
+    <p class="lead">Um marketplace para aproximar empresas que contratam serviços turísticos dos prestadores que podem atender essas demandas.</p>
+    <dl class="pmeta">
+      <div><dt>Produto</dt><dd>Marketplace B2B de turismo</dd></div>
+      <div><dt>Fluxos</dt><dd>Catálogo, desafios e propostas</dd></div>
+      <div><dt>Tecnologias</dt><dd><div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">Prisma</span><span class="chip">Better Auth</span><span class="chip">Tailwind CSS</span></div></dd></div>
+    </dl>
+  </header>
+  <section class="explorer project-art rv" aria-label="Telas reais do projeto LinkMeTur">
+    <div class="ex-head">
+      <div class="ex-tabs"><button>Landing page</button><button>Login</button></div>
+      <span class="ex-lbl">Site e telas reais do produto</span>
+    </div>
+    <div class="ex-frame">
+      <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url">linkmetur.com.br</span></div>
+      <div class="ex-body shots"><div class="screen" data-url="linkmetur.com.br"><img src="../telas/linkmetur-landing.png" alt="Página inicial pública do LinkMeTur, com sua proposta de conexão do trade turístico" width="1470" height="838"></div><div class="screen" data-url="web.linkmetur.com.br/login"><img src="../telas/linkmetur-login.png" alt="Tela de login real do LinkMeTur, com formulário e apresentação da plataforma" width="1470" height="838"></div></div>
+    </div>
+  </section>
+  <section class="pbody">
+    <div class="rv"><span class="num">O produto</span><p class="big2">O LinkMeTur organiza a conexão entre os dois lados do mercado: prestadores cadastram seus serviços, enquanto empresas contratantes publicam desafios e recebem propostas.</p></div>
+    <div class="rv"><span class="num">Fluxo principal</span><ul class="ticks"><li>Cadastro de pessoas e empresas com perfil de atuação</li><li>Busca e matching entre serviços e demandas</li><li>Envio e acompanhamento de propostas comerciais</li></ul></div>
+  </section>
+  <a class="pnext rv" href="ecos.html"><span class="num">Próximo projeto</span><b>ECOS <span class="ar">→</span></b></a>
+  <footer><span>© 2026 Samuell Targino</span><span><a href="https://github.com/samuelltargino" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/samuelltargino" target="_blank" rel="noopener">LinkedIn</a></span></footer>
+</main>
+<script>(()=>{const p=document.getElementById('prog');addEventListener('scroll',()=>{const h=document.documentElement;p.style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`},{passive:true});const show=()=>document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));if(!('IntersectionObserver'in window)){show()}else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}document.querySelectorAll('.explorer').forEach(ex=>{const tabs=[...ex.querySelectorAll('.ex-tabs button')],screens=[...ex.querySelectorAll('.screen')];if(!tabs.length||tabs.length!==screens.length)return;let i=0,timer;const showScreen=n=>{i=n;tabs.forEach((t,k)=>t.classList.toggle('on',k===n));screens.forEach((s,k)=>s.classList.toggle('on',k===n));ex.querySelector('.ex-url').textContent=screens[n].dataset.url};tabs.forEach((t,k)=>t.addEventListener('click',()=>{clearInterval(timer);showScreen(k)}));if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>showScreen((i+1)%screens.length),5000);showScreen(0)})})();</script>
+</body></html>

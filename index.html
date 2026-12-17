@@ -6,38 +6,39 @@
 <title>Samuell Targino · Desenvolvedor Full Stack</title>
 <meta name="description" content="Desenvolvedor Full Stack. SaaS multiempresa, documentos fiscais, filas e integrações, com React, Next.js, Node.js e PostgreSQL.">
 <link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tailwind.css?v=tw-3">
+<link rel="stylesheet" href="style.css?v=tw-4">
 </head>
-<body>
+<body class="min-h-screen bg-canvas text-ink font-sans text-base leading-[1.6] antialiased overflow-x-hidden">
 <div class="prog" id="prog"></div>
-<nav>
-  <div class="wrap">
+<nav class="sticky top-0 z-20 border-b border-stroke bg-canvas/75 backdrop-blur-[14px]">
+  <div class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5 flex h-16 items-center justify-between">
     <a href="index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
-    <ul>
-      <li class="hm"><a href="index.html#projetos">Projetos</a></li>
-      <li class="hm"><a href="index.html#casos">Casos</a></li>
-      <li class="hm"><a href="index.html#sobre">Sobre</a></li>
+    <ul class="flex list-none items-center gap-[30px] text-sm">
+      <li class="hm max-[900px]:hidden"><a href="index.html#projetos">Projetos</a></li>
+      <li class="hm max-[900px]:hidden"><a href="index.html#casos">Casos</a></li>
+      <li class="hm max-[900px]:hidden"><a href="index.html#sobre">Sobre</a></li>
       <li><a class="btn sm" href="index.html#contato">Contato</a></li>
     </ul>
   </div>
 </nav>
 
-<main class="wrap">
+<main class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5">
 
-  <header class="hero">
+  <header class="hero relative grid items-center justify-between gap-16 pt-[104px] pb-[88px] grid-cols-[minmax(0,640px)_minmax(0,600px)] max-[1200px]:grid-cols-1 max-[900px]:gap-10 max-[900px]:pt-12">
     <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="grid-bg" aria-hidden="true"></div>
-    <div>
-      <h1>Eu construo SaaS que aguenta produção:<br>
+    <div class="w-full max-w-[760px] max-[1200px]:col-span-full max-[1200px]:max-w-none">
+      <h1>Eu construo SaaS<br>para produção:<br>
         <span class="rot" aria-live="polite"><span class="on">da ideia ao deploy.</span><span>filas de alto volume.</span><span>sistemas multiempresa.</span><span>integrações com IA.</span></span>
       </h1>
-      <p class="lead">Sou Samuell Targino, desenvolvedor full stack. Desde 2024 crio e evoluo sistemas em produção com React, Next.js, Node.js e PostgreSQL, da interface ao deploy.</p>
+      <p class="lead">Sou Samuell Targino, desenvolvedor full stack. Crio e evoluo sistemas em produção com React, Next.js, Node.js e PostgreSQL, da interface ao deploy.</p>
       <div class="cta">
         <a class="btn pri" href="#projetos">Ver projetos <span class="ar">→</span></a>
         <a class="btn" href="#casos">Ler os casos</a>
       </div>
     </div>
-    <div class="console deploy" id="dp" aria-hidden="true">
+    <div class="console deploy w-full min-w-0 max-[1200px]:col-span-full" id="dp" aria-hidden="true">
       <div class="bar"><i></i><i></i><i></i><span>entrega · convidar a equipe</span><b class="ns" id="dpNow"></b></div>
       <div class="stp"><div class="pg"></div><div class="s"><i>1</i>ideia</div><div class="s"><i>2</i>pesquisa</div><div class="s"><i>3</i>ux/ui</div><div class="s"><i>4</i>dados</div><div class="s"><i>5</i>código</div><div class="s"><i>6</i>testes</div><div class="s"><i>7</i>deploy</div></div>
       <div class="stage">
@@ -82,13 +83,13 @@
     <div class="stat rv"><svg class="spark" viewBox="0 0 70 28"><path d="M0 23 L12 21 L24 19 L36 14 L46 15 L58 7 L70 4"/></svg><b data-to="630" data-pre="~">0</b><span>produtores rurais atendidos</span></div>
   </div>
 
-  <section id="projetos">
+  <section id="projetos" class="pt-section-gap">
     <div class="sh rv">
       <div><span class="num">01</span><h2>Projetos</h2></div>
-      <p>Produtos próprios e trabalhos em produção. Clique em um projeto para explorar as telas.</p>
+      <p>Uma seleção de produtos e sistemas. Clique em um projeto para conhecer o contexto, os recursos e as tecnologias.</p>
     </div>
 
-    <div class="grid">
+    <div class="project-grid">
       <article class="card feat rv">
         <div style="display:flex;flex-direction:column;gap:14px">
           <span class="status">Em desenvolvimento · produto próprio</span>
@@ -158,10 +159,49 @@
         <p>Software sob medida para pequenos negócios: concepção, design e desenvolvimento do site.</p>
         <div class="chips"><span class="chip">Design</span><span class="chip">Front-end</span></div>
       </article>
+
+      <article class="card third rv">
+        <img class="cv" src="capas/ecos.svg" alt="Ilustração de interface editorial do ECOS" loading="lazy">
+        <span class="kind">SaaS · operação editorial</span>
+        <h3><a class="stretch" href="projetos/ecos.html">ECOS</a></h3>
+        <p>Plataforma para planejar, produzir, revisar e aprovar conteúdo, com ferramentas de IA alinhadas ao contexto da empresa.</p>
+        <ul>
+          <li>Geração de conteúdo em lote com base em documentos de referência</li>
+          <li>Fluxo editorial com calendário, aprovações e equipe</li>
+          <li>Tom de voz e consumo de IA configuráveis</li>
+        </ul>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">IA generativa</span></div>
+      </article>
+
+      <article class="card third rv">
+        <img class="cv" src="capas/acf.svg" alt="Ilustração visual do Essent ACF" loading="lazy">
+        <span class="kind">SaaS · contábil e fiscal</span>
+        <h3><a class="stretch" href="projetos/acf.html">Essent ACF</a></h3>
+        <p>Plataforma multi-escritório para análises contábeis e fiscais com apoio de IA e validação profissional.</p>
+        <ul>
+          <li>Análises de onboarding, mensal e preventivo</li>
+          <li>Relatórios assistidos por IA e homologados por contador</li>
+          <li>Dados separados por escritório e permissões por função</li>
+        </ul>
+        <div class="chips"><span class="chip">React</span><span class="chip">TanStack</span><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">IA</span></div>
+      </article>
+
+      <article class="card third rv">
+        <img class="cv" src="capas/linkmetur.svg" alt="Arte abstrata em verde e azul para o LinkMeTur" loading="lazy">
+        <span class="kind">Marketplace B2B · turismo</span>
+        <h3><a class="stretch" href="projetos/linkmetur.html">LinkMeTur</a></h3>
+        <p>Marketplace que conecta empresas contratantes a prestadores de serviços do setor de turismo, com catálogo, desafios e propostas.</p>
+        <ul>
+          <li>Perfis para empresas contratantes e prestadoras</li>
+          <li>Busca de serviços e matching entre oportunidades e prestadores</li>
+          <li>Fluxo de propostas comerciais</li>
+        </ul>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">Prisma</span><span class="chip">Tailwind CSS</span></div>
+      </article>
     </div>
   </section>
 
-  <section id="casos">
+  <section id="casos" class="pt-section-gap">
     <div class="sh rv">
       <div><span class="num">02</span><h2>Casos</h2></div>
       <p>Problemas reais e como resolvi cada um. Clique para ver o fluxo e as decisões.</p>
@@ -173,7 +213,7 @@
     </div>
   </section>
 
-  <section id="como">
+  <section id="como" class="pt-section-gap">
     <div class="sh rv">
       <div><span class="num">03</span><h2>Como trabalho</h2></div>
       <p>O mesmo caminho em todo projeto, do primeiro papo ao sistema rodando.</p>
@@ -186,7 +226,7 @@
     </ol>
   </section>
 
-  <section id="experiencia">
+  <section id="experiencia" class="pt-section-gap">
     <div class="sh rv"><div><span class="num">04</span><h2>Experiência</h2></div></div>
     <div class="xp" id="xp">
       <div class="fill" id="xpfill"></div>
@@ -222,28 +262,56 @@
     </div>
   </section>
 
-  <section id="stack">
-    <div class="sh rv"><div><span class="num">05</span><h2>Stack</h2></div></div>
-    <div class="stack">
-      <div class="rv"><h4>Front-end</h4><div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">shadcn/Radix</span><span class="chip">TanStack Query</span><span class="chip">Zod</span></div></div>
-      <div class="rv"><h4>Back-end e dados</h4><div class="chips"><span class="chip">Node.js</span><span class="chip">NestJS</span><span class="chip">Fastify</span><span class="chip">PostgreSQL</span><span class="chip">Prisma</span><span class="chip">Redis</span><span class="chip">BullMQ</span></div></div>
-      <div class="rv"><h4>Infra e qualidade</h4><div class="chips"><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Sentry</span><span class="chip">Playwright</span></div></div>
-      <div class="rv"><h4>IA</h4><div class="chips"><span class="chip">APIs de IA generativa</span><span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">Cursor</span></div></div>
+  <section id="stack" class="pt-section-gap">
+    <div class="sh rv"><div><span class="num">05</span><h2>Stack</h2></div><p>Tecnologias que uso para construir, operar e evoluir produtos digitais.</p></div>
+    <div class="stack-groups">
+      <section class="stack-group" aria-labelledby="stack-build-title">
+        <div class="stack-rows rv">
+          <header class="stack-card-head"><span>01</span><h3 id="stack-build-title">Construir produto</h3><p>Da interface às regras de negócio.</p></header>
+          <div class="stack-card-content">
+          <div class="stack-row"><h4>Front-end</h4><p>React · Next.js · TypeScript · JavaScript · Tailwind CSS · shadcn/ui · Radix UI</p></div>
+          <div class="stack-row"><h4>Back-end e APIs</h4><p>Node.js · Express · Fastify · Prisma · APIs REST</p></div>
+          <div class="stack-row"><h4>Estado, autenticação e integrações</h4><p>Zustand · TanStack Query · SWR · Better Auth · Supabase · Resend · APIs de terceiros</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="stack-group" aria-labelledby="stack-ops-title">
+        <div class="stack-rows rv">
+          <header class="stack-card-head"><span>02</span><h3 id="stack-ops-title">Dados e operação</h3><p>Processamento, entrega e confiabilidade.</p></header>
+          <div class="stack-card-content">
+          <div class="stack-row"><h4>Banco de dados</h4><p>PostgreSQL · MySQL · MongoDB · Redis</p></div>
+          <div class="stack-row"><h4>Filas e processamento</h4><p>BullMQ · Redis · Processamento assíncrono</p></div>
+          <div class="stack-row"><h4>Infraestrutura e deploy</h4><p>Docker · AWS · Vercel · VPS · GitHub Actions · CI/CD</p></div>
+          <div class="stack-row"><h4>Qualidade e testes</h4><p>Playwright · Zod · Ferramentas de validação</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="stack-group" aria-labelledby="stack-collab-title">
+        <div class="stack-rows rv">
+          <header class="stack-card-head"><span>03</span><h3 id="stack-collab-title">Produto e colaboração</h3><p>Design, IA e trabalho em equipe.</p></header>
+          <div class="stack-card-content">
+          <div class="stack-row"><h4>UX/UI</h4><p>Figma · FigJam · Design responsivo · Sistemas de componentes · Arquitetura de informação · Dashboards</p></div>
+          <div class="stack-row"><h4>IA e desenvolvimento</h4><p>Claude Code · OpenAI Codex · Cursor · GitHub Copilot · Windsurf</p></div>
+          <div class="stack-row"><h4>Modelos e aplicações de IA</h4><p>Claude · ChatGPT/GPT · Gemini · Grok · Llama · APIs de IA · Agentes · Automações · LLMs</p></div>
+          <div class="stack-row"><h4>Gestão e versionamento</h4><p>Azure DevOps · Trello · Jira · Notion · GitHub Projects · Git · GitHub · GitLab · Scrum · Kanban</p></div>
+          </div>
+        </div>
+      </section>
     </div>
   </section>
 
 
-  <section id="sobre">
+  <section id="sobre" class="pt-section-gap">
     <div class="sh rv"><div><span class="num">06</span><h2>Sobre</h2></div></div>
     <div class="about">
       <div class="pic rv"><img src="foto.jpg" alt="Foto de Samuell Targino"></div>
       <div>
         <p class="big rv">Gosto de pegar um processo <em>chato e manual</em> e transformar em sistema que roda sozinho, com dados no lugar certo.</p>
-        <p class="txt rv">Trabalho com produtos SaaS desde 2024, nas áreas fiscal, contábil, jurídica e de turismo. Fora do trabalho, construo produtos próprios como o Danfio e o Auditor, e escrevo sobre o que aprendo no caminho.</p>
+        <p class="txt rv">Trabalho com produtos SaaS desde 2023, nas áreas fiscal, contábil, jurídica e de turismo. Fora do trabalho, construo produtos próprios como o Danfio e o Auditor, e escrevo sobre o que aprendo no caminho.</p>
+        <div class="about-divider" aria-hidden="true"></div>
         <div class="facts">
           <div class="rv"><h4>Formação</h4><ul><li>Programador BR</li><li>Rocketseat</li><li>G4</li><li>Cursos de UX</li></ul></div>
-          <div class="rv"><h4>Idiomas</h4><ul><li>Português nativo</li><li>Inglês: escuta avançada</li><li>Espanhol básico</li></ul></div>
-          <div class="rv"><h4>Ferramentas de IA</h4><ul><li>Claude Code</li><li>Codex</li><li>Cursor</li></ul></div>
+          <div class="rv"><h4>Idiomas</h4><ul><li>Português nativo</li><li>Inglês avançado</li><li>Espanhol básico</li></ul></div>
         </div>
       </div>
     </div>
@@ -305,7 +373,7 @@
 
   // rotating words
   const words = [...document.querySelectorAll('h1 .rot span')]; let wi = 0;
-  if (!reduce) setInterval(() => {
+  if (!reduce && words.length > 1) setInterval(() => {
     const cur = words[wi]; cur.classList.remove('on'); cur.classList.add('out');
     wi = (wi + 1) % words.length; const nx = words[wi];
     nx.classList.remove('out'); void nx.offsetWidth; nx.classList.add('on');
@@ -362,6 +430,16 @@
   let st = 0;
   const next = () => { st = (st + 1) % ss.length; show(st); setTimeout(next, st === CODE ? 4400 : 2900); };
   if (reduce) show(last); else { show(0); setTimeout(next, 2900); }
+})();
+</script>
+<script>
+(() => {
+  const section = document.querySelector('#stack'); if (!section) return;
+  const buttons = [...section.querySelectorAll('[data-idea]')];
+  buttons.forEach(button => button.addEventListener('click', () => {
+    buttons.forEach(b => { const active = b === button; b.classList.toggle('on', active); b.setAttribute('aria-pressed', String(active)); });
+    section.querySelectorAll('[data-variant]').forEach(v => { v.hidden = v.dataset.variant !== button.dataset.idea; });
+  }));
 })();
 </script>
 <script>

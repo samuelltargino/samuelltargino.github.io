@@ -5,26 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CSS · protocolo no PJe · Samuell Targino</title>
 <link rel="icon" href="../logo.svg">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../tailwind.css?v=tw-3">
+<link rel="stylesheet" href="../style.css?v=tw-4">
 </head>
-<body>
+<body class="min-h-screen bg-canvas text-ink font-sans text-base leading-[1.6] antialiased overflow-x-hidden">
 <div class="prog" id="prog"></div>
-<nav>
-  <div class="wrap">
+<nav class="sticky top-0 z-20 border-b border-stroke bg-canvas/75 backdrop-blur-[14px]">
+  <div class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5 flex h-16 items-center justify-between">
     <a href="../index.html" class="logo" aria-label="samuell.dev, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.43 0C1.09 0 0 1.1 0 2.46v43.08C0 46.9 1.09 48 2.43 48h43.14C46.91 48 48 46.9 48 45.54V2.46C48 1.1 46.91 0 45.57 0H2.43Zm4.25 34.46v-8.04c0-.68.55-1.23 1.22-1.23h6.23c.67 0 1.21-.55 1.21-1.23V13.54c0-.68.55-1.23 1.22-1.23h23.54c.67 0 1.22.55 1.22 1.23v10.42c0 .68-.55 1.23-1.22 1.23h-6.23c-.67 0-1.21.55-1.21 1.23v8.04c0 .68-.55 1.23-1.22 1.23H7.9c-.67 0-1.22-.55-1.22-1.23Z"/></svg><span class="lt">samuell<span>.</span>dev</span></a>
-    <ul>
-      <li class="hm"><a href="../index.html#projetos">Projetos</a></li>
-      <li class="hm"><a href="../index.html#casos">Casos</a></li>
-      <li class="hm"><a href="../index.html#sobre">Sobre</a></li>
+    <ul class="flex list-none items-center gap-[30px] text-sm">
+      <li class="hm max-[900px]:hidden"><a href="../index.html#projetos">Projetos</a></li>
+      <li class="hm max-[900px]:hidden"><a href="../index.html#casos">Casos</a></li>
+      <li class="hm max-[900px]:hidden"><a href="../index.html#sobre">Sobre</a></li>
       <li><a class="btn sm" href="../index.html#contato">Contato</a></li>
     </ul>
   </div>
 </nav>
 
-<main class="wrap">
-  <header class="phero">
+<main class="wrap mx-auto max-w-portfolio px-[135px] max-[900px]:px-8 max-[640px]:px-5">
+  <header class="phero relative max-w-[860px] pt-16 pb-10">
     <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-    <a class="back" href="../index.html#projetos">← Projetos</a>
+
+
     <span class="kind">Produto construído do zero · Grupo Essent</span>
     <h1>CSS · protocolo no PJe</h1>
     <p class="lead">Automatiza o protocolo de petições no PJe. Construí o produto do zero e fui responsável por quase todo o código.</p>
@@ -36,14 +38,14 @@
     
   </header>
 
-  <section class="explorer rv" aria-label="Telas do projeto">
+  <section class="explorer rv mt-0 pt-6" aria-label="Telas do projeto">
     <div class="ex-head">
-      <div class="ex-tabs"><button>Início</button><button>Fila</button><button>Nova petição</button></div>
-      <span class="ex-lbl">Telas do sistema · dados de exemplo</span>
+      <div class="ex-tabs"><button>Site público</button><button>Painel</button><button>Fila</button><button>Nova petição</button></div>
+      <span class="ex-lbl">Site e telas do produto</span>
     </div>
     <div class="ex-frame">
       <div class="ex-bar"><i></i><i></i><i></i><span class="ex-url"></span></div>
-      <div class="ex-body shots"><div class="screen" data-url="css.app"><img src="../telas/css-1.jpg" alt="Painel inicial com o resumo dos protocolos" width="1600" height="860"></div><div class="screen" data-url="css.app/fila"><img src="../telas/css-2.jpg" alt="Fila de petições a protocolar" width="1600" height="860"></div><div class="screen" data-url="css.app/peticoes/nova"><img src="../telas/css-3.jpg" alt="Formulário de nova petição" width="1600" height="860"></div></div>
+      <div class="ex-body shots"><div class="screen" data-url="peticoes.css-adv.com"><img src="../telas/css-landing.png" alt="Página inicial pública do CSS, com apresentação do serviço de protocolo no PJe" width="1470" height="838"></div><div class="screen" data-url="css.app"><img src="../telas/css-1.jpg" alt="Painel inicial com o resumo dos protocolos" width="1600" height="860"></div><div class="screen" data-url="css.app/fila"><img src="../telas/css-2.jpg" alt="Fila de petições a protocolar" width="1600" height="860"></div><div class="screen" data-url="css.app/peticoes/nova"><img src="../telas/css-3.jpg" alt="Formulário de nova petição" width="1600" height="860"></div></div>
     </div>
   </section>
 
