@@ -93,7 +93,7 @@
   .stat.in .spark path{animation:draw 1.6s .3s forwards}
   @keyframes draw{to{stroke-dashoffset:0}}
 
-  section{padding:120px 0 0}
+  section{padding:164px 0 0}
   .sh{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:36px}
   .sh h2{font-size:clamp(32px,3.4vw,52px);letter-spacing:-.035em;line-height:1}
   .sh p{color:var(--mut);font-size:16px;max-width:460px}
